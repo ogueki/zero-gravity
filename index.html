@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zero Gravity - 無重力検索</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="stars-canvas"></canvas>
+    
+    <div id="physics-container">
+        <!-- Logo -->
+        <div class="physics-element" id="logo-container">
+            <h1 class="logo">
+                <span class="letter" style="color: #4285f4;">Z</span>
+                <span class="letter" style="color: #ea4335;">e</span>
+                <span class="letter" style="color: #fbbc05;">r</span>
+                <span class="letter" style="color: #4285f4;">o</span>
+                <span class="letter" style="color: #34a853;"> </span>
+                <span class="letter" style="color: #ea4335;">G</span>
+                <span class="letter" style="color: #fbbc05;">r</span>
+                <span class="letter" style="color: #4285f4;">a</span>
+                <span class="letter" style="color: #34a853;">v</span>
+                <span class="letter" style="color: #ea4335;">i</span>
+                <span class="letter" style="color: #fbbc05;">t</span>
+                <span class="letter" style="color: #4285f4;">y</span>
+            </h1>
+        </div>
+
+        <!-- Search Box -->
+        <div class="physics-element" id="search-container">
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="宇宙を検索..." autocomplete="off">
+                <div class="search-icons">
+                    <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20">
+                        <path fill="#9aa0a6" d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="physics-element" id="button-container">
+            <button class="space-button" id="btn-search">Zero Search</button>
+            <button class="space-button" id="btn-lucky">I'm Floating Lucky</button>
+        </div>
+
+        <!-- Floating Elements -->
+        <div class="physics-element floating-object" id="planet1">
+            <div class="planet planet-1"></div>
+        </div>
+        <div class="physics-element floating-object" id="planet2">
+            <div class="planet planet-2"></div>
+        </div>
+        <div class="physics-element floating-object" id="planet3">
+            <div class="planet planet-3"></div>
+        </div>
+        <div class="physics-element floating-object" id="rocket">
+            <div class="rocket-icon">🚀</div>
+        </div>
+        <div class="physics-element floating-object" id="astronaut">
+            <div class="astronaut-icon">👨‍🚀</div>
+        </div>
+        <div class="physics-element floating-object" id="satellite">
+            <div class="satellite-icon">🛸</div>
+        </div>
+        <div class="physics-element floating-object" id="moon">
+            <div class="moon-icon">🌙</div>
+        </div>
+        <div class="physics-element floating-object" id="star1">
+            <div class="star-icon">⭐</div>
+        </div>
+
+        <!-- Info Cards -->
+        <div class="physics-element" id="info-card-1">
+            <div class="info-card">
+                <h3>🌌 無重力モード</h3>
+                <p>マウスでドラッグして遊ぼう！</p>
+            </div>
+        </div>
+        <div class="physics-element" id="info-card-2">
+            <div class="info-card">
+                <h3>🪐 宇宙を漂う</h3>
+                <p>全ての要素が浮遊します</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="controls">
+        <button id="reset-btn" class="control-btn">🔄 リセット</button>
+        <button id="gravity-btn" class="control-btn">⬇️ 重力ON</button>
+        <button id="explode-btn" class="control-btn">💥 爆発</button>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
